@@ -1,7 +1,7 @@
 ---
 title: 'Hay.chat: Product and Go-to-Market'
 shortTitle: 'Hay.chat'
-excerpt: 'Product ownership and go-to-market for Hay.chat, the AI customer support platform I co-founded.'
+excerpt: 'Marketing and project delivery for Hay.chat, an AI customer support platform.'
 outcome: 'From an empty backlog to a live product in 14 months, with 50+ features shipped and a 120+ page website.'
 homeLine: 'Empty backlog to live product in 14 months.'
 client: 'Hay.chat'
@@ -19,18 +19,18 @@ facts:
   - label: 'Company'
     value: 'Hay.chat'
   - label: 'Role'
-    value: 'Co-Founder, Product & Go-to-Market'
+    value: 'Head of Marketing & Project Delivery'
   - label: 'Timeline'
     value: 'August 2025 to today'
   - label: 'Scope'
     value: 'Product backlog, website, SEO, outbound, events'
   - label: 'Partners'
-    value: 'My co-founder (engineering)'
+    value: 'Engineering lead'
 
 stats:
   - value: '50+'
     label: 'features shipped in 14 monthly releases'
-    note: 'Co-directed with my co-founder, August 2025 to October 2026'
+    note: 'Co-directed with the engineering lead, August 2025 to October 2026'
   - value: '16'
     label: 'live integrations, plus the built-in web chat'
     note: '317 actions available to the AI agent'
@@ -41,17 +41,17 @@ stats:
     label: 'of support scenarios where AI cost more than the helpdesk'
     note: 'A 40-scenario, seven-vendor pricing study I wrote up and pitched to trade press'
 
-summary: "Hay.chat is an EU-hosted, source-available AI customer support platform for e-commerce and B2B SaaS. I co-founded it in August 2025 with an engineering co-founder who leads the build. I own what gets built and why, and everything that faces the market: the backlog, the pitch, the website, outbound and events."
+summary: "Hay.chat is an EU-hosted, source-available AI customer support platform for e-commerce and B2B SaaS. I've been on it since August 2025, alongside an engineering lead who runs the build. I own what gets built and why, and everything that faces the market: the backlog, the pitch, the website, outbound and events."
 
 cards:
   challenge:
-    - 'Two founders, no employees and no marketing team, up against Intercom, Zendesk and Gorgias.'
+    - 'A team of two, with no marketing team, up against Intercom, Zendesk and Gorgias.'
     - 'No backlog yet for the first release, and GDPR to get right from the start for an EU-hosted product.'
     - 'About 90% of search traffic came from people looking for an unrelated video chat app, and no commercial page ranked above position 15.'
     - 'Web Summit 2025 showed real demand, but our first version wasn''t ready for it.'
   approach:
     - 'We chose to rebuild rather than sell what we had. In January 2026 we re-engineered the platform, from the engine to every integration.'
-    - 'I wrote every feature down before anyone built it, as a user story with acceptance criteria and a definition of done, so my co-founder could pick up a ticket and build without a meeting.'
+    - 'I wrote every feature down before anyone built it, as a user story with acceptance criteria and a definition of done, so the engineering lead could pick up a ticket and build without a meeting.'
     - 'I audited our 15 go-to-market plans against the backlog. The highest-ranked plans had the emptiest epics and stale assumptions, so I re-sequenced the marketplace launches.'
     - 'I kept our claims honest. I cut traction claims we couldn''t stand behind from the pitch, retired the pilot language once the pilot programme ended and described Hay as source-available, not open source.'
   outcome:
@@ -84,7 +84,7 @@ gallery:
     caption: 'Every integration was specified in the backlog before it was built.'
 
 lessons:
-  - 'Write it down before anyone builds it. Every feature started as a user story with acceptance criteria, so two founders always worked from the same plan.'
+  - 'Write it down before anyone builds it. Every feature started as a user story with acceptance criteria, so the two of us always worked from the same plan.'
   - 'Check the live search results before writing a page. Difficulty scores alone gave false positives, so I classified 55 results pages by hand.'
   - 'Treat AI as the production team. I write the brief, review the output and decide what ships.'
 ---
@@ -100,4 +100,4 @@ The 31 August 2026 baseline showed the problem: most search traffic was brand co
 
 ## Pitching, outbound and events
 
-For the Startup World Cup at Dublin Tech Summit I cut the pitch from 6:01 to 4:48 to fit a five-minute slot, and we made the Irish final. For SIM Conference in Portugal and Dublin Tech Summit I ranked the goals (press first, then customers, then partners) and left investment out. I wrote the offer cards to stay useful for follow-ups through Q3. At Web Summit Lisbon 2025 my co-founder and I screened about 300 contacts by hand, which gave us 67 qualified leads. Outbound ran as six segmented Lemlist campaigns on two new sending domains, warmed up before launch.
+For the Startup World Cup at Dublin Tech Summit I cut the pitch from 6:01 to 4:48 to fit a five-minute slot, and we made the Irish final. For SIM Conference in Portugal and Dublin Tech Summit I ranked the goals (press first, then customers, then partners) and left investment out. I wrote the offer cards to stay useful for follow-ups through Q3. At Web Summit Lisbon 2025 the engineering lead and I screened about 300 contacts by hand, which gave us 67 qualified leads. Outbound ran as six segmented Lemlist campaigns on two new sending domains, warmed up before launch.
