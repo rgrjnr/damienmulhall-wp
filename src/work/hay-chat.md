@@ -41,7 +41,7 @@ stats:
     label: 'of support scenarios where AI cost more than the helpdesk'
     note: 'A 40-scenario, seven-vendor pricing study I wrote up and pitched to trade press'
 
-summary: "Hay.chat is an EU-hosted, source-available AI customer support platform for e-commerce and B2B SaaS. I've been on it since August 2025, alongside an engineering lead who runs the build. I own what gets built and why, and everything that faces the market: the backlog, the pitch, the website, outbound and events."
+summary: "Hay.chat is an EU-hosted, open source AI customer support platform for e-commerce and B2B SaaS. I've been on it since August 2025, alongside an engineering lead who runs the build. I own what gets built and why, and everything that faces the market: the backlog, the pitch, the website, outbound and events."
 
 cards:
   challenge:
@@ -53,7 +53,7 @@ cards:
     - 'We chose to rebuild rather than sell what we had. In January 2026 we re-engineered the platform, from the engine to every integration.'
     - 'I wrote every feature down before anyone built it, as a user story with acceptance criteria and a definition of done, so the engineering lead could pick up a ticket and build without a meeting.'
     - 'I audited our 15 go-to-market plans against the backlog. The highest-ranked plans had the emptiest epics and stale assumptions, so I re-sequenced the marketplace launches.'
-    - 'I kept our claims honest. I cut traction claims we couldn''t stand behind from the pitch, retired the pilot language once the pilot programme ended and described Hay as source-available, not open source.'
+    - 'I kept our claims honest. I cut traction claims we couldn''t stand behind from the pitch, and retired the pilot language once the pilot programme ended.'
   outcome:
     - 'A live, EU-hosted product 14 months after the first backlog, with 50+ features over 14 monthly releases and the GDPR work shipped between December 2025 and April 2026.'
     - 'A place in the Irish final of the Startup World Cup, and 67 qualified leads from Web Summit Lisbon 2025.'
